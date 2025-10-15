@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ottopply - Automated Job Applications</title>
+    <meta name="description" content="Ottopply automates your job search with smart matching, scheduled applications, and a clean dashboard to track progress.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <meta property="og:title" content="Ottopply - Automated Job Applications">
+    <meta property="og:description" content="Automate job applications, track progress, and personalize preferences.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://localhost:8000/">
+    <meta property="og:image" content="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><rect width='120' height='120' rx='20' fill='%231976d2'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='48' fill='white'>O</text></svg>">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect width='64' height='64' rx='14' fill='%231976d2'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-size='28' fill='white'>O</text></svg>">
+</head>
+<body>
+    <div class="site-bg" aria-hidden="true"></div>
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Primary">
+        <div class="container">
+            <a href="#/" class="brand" aria-label="Home">Ottopply</a>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">☰</button>
+            <ul class="nav-links" id="primary-navigation">
+                <li><a href="#/dashboard">Dashboard</a></li>
+                <li><a href="#/scheduler">Scheduler</a></li>
+                <li><a href="#/profile">Profile</a></li>
+                <li><a href="#/job-preferences">Job Preferences</a></li>
+                <li><a href="#/login">Login</a></li>
+                <li><a href="#/signup">Sign Up</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div id="app">
+        <!-- Content will be loaded here by JavaScript -->
+    </div>
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Ottopply</h4>
+                    <p>Automating job applications and tracking to save your time.</p>
+                </div>
+                <nav aria-label="Footer">
+                    <ul>
+                        <li><a href="#/">Home</a></li>
+                        <li><a href="#/dashboard">Dashboard</a></li>
+                        <li><a href="#/profile">Profile</a></li>
+                        <li><a href="#/job-preferences">Preferences</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-legal">
+                    <ul>
+                        <li><a href="#/privacy">Privacy</a></li>
+                        <li><a href="#/terms">Terms</a></li>
+                        <li><a href="#/contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span id="footerYear"></span> Ottopply. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <div class="toast" id="appToast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="script.js" defer></script>
+</body>
+</html>
